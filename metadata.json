@@ -1,0 +1,6 @@
+{
+  "name": "StatForge Studio",
+  "description": "Interactive JMP-style statistical visualization workbench with PostgreSQL and Azure Blob Storage connectivity plus downloadable Python GUI source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
